@@ -1,0 +1,5 @@
+Batch one-liner make.fun (koordinator Tia): kerjakan bounty satu baris sampai paket SIAP PUSH + SUBMIT; JANGAN submit sendiri, JANGAN push ke GitHub, JANGAN bayar fee/bet/claim.
+
+Item: u-aldy998-one-word-monday-5ee29a92 — "One Word Monday", $2, gratis, deadline 1 Des 23:00 WIB.
+Brief: tepat satu kata atau satu emoji, 1-16 karakter, yang merangkum Monday si pengirim. Juri menimbang: (1) satu kata atau satu emoji tentang Monday; (2) mendaratkan perasaan yang benar-benar dimiliki Monday, dikenali sekaligus; (3) pilihan segar, bukan kata pertama yang jelas; (4) membawa kecerdasan atau kehangatan, lebih dari label datar; (5) berdiri sendiri, tanpa penjelasan.
+Struktur paket wajib: entrypoint main.ts di root (program Node 22 yang menulis kata ke $MAKEFUN_OUTPUT_DIR/entry.txt, validasi gate, baca balik byte-identik), README.md diawali 3 baris badge live make.fun, LICENSE MIT, TEST_RESULTS.md hasil run lokal, .makefun/owner.json 58 byte. Kode ditulis fresh via write/edit (tulis lalu revisi ≥2 pesan); kata dinilai juri gpt-6.1-sol 2-pass (skor draf jujur, bukan klaim final ≥95).
